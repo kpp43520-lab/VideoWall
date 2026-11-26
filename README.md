@@ -256,8 +256,8 @@ A: 检查Qt版本是否符合要求，确保所有第三方库路径正确
 ## 联系方式
 
 如有问题或建议，可通过以下方式联系：
-- 项目地址：https://github.com/yourusername/hplayer
-- 邮箱：your.email@example.com
+- 项目地址：https://github.com/kpp43520-lab/hplayer
+- 邮箱：kpp43520@gmail.com
 
 ## 更新日志
 
