@@ -1,3 +1,4 @@
+
 # HPlayer - 基于Qt+FFmpeg+OpenCV的视频播放器
 
 ## 项目概述
@@ -70,6 +71,22 @@ hplayer-master/
 - 支持日志文件大小限制和自动清理
 
 ## 编译运行
+## 运行截图
+<img width="884" height="556" alt="image" src="https://github.com/user-attachments/assets/8b780d94-009c-43b5-b629-c9a599fb6cba" />
+<img width="626" height="349" alt="image" src="https://github.com/user-attachments/assets/533bc479-5b07-4270-8ef5-f8f4e6727200" />
+<img width="582" height="327" alt="image" src="https://github.com/user-attachments/assets/6495424e-115f-4cbc-bc30-91b18a59084d" />
+<img width="594" height="328" alt="image" src="https://github.com/user-attachments/assets/e9765490-bb44-414d-9d88-214396772193" />
+<img width="633" height="488" alt="image" src="https://github.com/user-attachments/assets/5ffbc51a-a596-460c-864d-4e47a483c83d" />
+<img width="711" height="496" alt="image" src="https://github.com/user-attachments/assets/3f04c366-fd40-48f0-bc6b-da6b8c74d722" />
+
+
+
+
+
+
+
+
+
 
 ### 环境要求
 - Windows 10/11 (64位)
