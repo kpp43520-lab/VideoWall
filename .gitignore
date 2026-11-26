@@ -1,0 +1,34 @@
+# Build outputs
+bin/
+build/
+tmp/
+Makefile
+Makefile.*
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# IDE / qmake
+.vs/
+.qtcreator/
+.qmake.stash
+*.pro.user
+*.pro.user.*
+autogen/
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*.pyc
+
+# Third-party prebuilt libs (not source)
+3rd/include/
+3rd/lib/
+opencv4.10/
+
+# Logs
+*.log
