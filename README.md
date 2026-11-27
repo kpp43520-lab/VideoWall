@@ -1,5 +1,5 @@
 
-# HPlayer - 基于Qt+FFmpeg+OpenCV的视频播放器
+# VideoWall - 基于Qt+FFmpeg+OpenCV的视频播放器
 
 ## 项目概述
 
